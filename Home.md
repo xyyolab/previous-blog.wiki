@@ -2,6 +2,10 @@
 
 Lists that I need to do.
 
+2019.10.15
+-----------
+- [] Open Blog.
+
 2019.10.31
 -----------
 - [ ] Manage routes.
@@ -20,7 +24,7 @@ Lists that I need to do.
 - [ ] Language Selector.
 - [ ] Appearance Appearance.
 - [ ] Switch to [Vue Router](https://router.vuejs.org/).
-- [ ] Docker image.
+- [ ] Build a docker image for new server.
 - [ ] Breadcrumb.
 - [ ] Tags side bar.
 
