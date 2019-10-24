@@ -1,6 +1,6 @@
 ## My Schedule
 
-Note of this Blog.
+Lists that I need to do.
 
 2019.10.31
 -----------
