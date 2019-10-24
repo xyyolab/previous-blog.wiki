@@ -1,4 +1,4 @@
-## My Schedule
+## To Do List
 
 Lists that I need to do.
 
