@@ -4,7 +4,7 @@ Lists that I need to do.
 
 2019.10.15
 -----------
-- [] Open Blog.
+- [x] Open Blog.
 
 2019.10.31
 -----------
