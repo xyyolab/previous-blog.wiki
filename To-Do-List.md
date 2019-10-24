@@ -2,15 +2,20 @@
 
 Note of this Blog.
 
+2019.10.31
+-----------
 - [ ] Manage routes.
 - [ ] Fix index page 'no results' error.
 - [ ] Optimize all images
 - [ ] Connect local project to a remote database.
-- [ ] CricleCi configuration.
+- [ ] cricleci configuration.
 - [ ] Add `php artisan seed`.
 - [ ] Add [Laravel Dust](https://laravel.com/docs/6.x/dusk) test.
 - [ ] Add [Laravel telescope](https://laravel.com/docs/6.x/telescope).
-2019.10.31
+
+
+2020.01.01
+----------
 
 - [ ] Language Selector.
 - [ ] Appearance Appearance.
@@ -18,5 +23,6 @@ Note of this Blog.
 - [ ] Docker image.
 - [ ] Breadcrumb.
 - [ ] Tags side bar.
-2020.01.01
+***
 
+***
