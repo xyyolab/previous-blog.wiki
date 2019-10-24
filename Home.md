@@ -23,6 +23,7 @@ Lists that I need to do.
 - [ ] Docker image.
 - [ ] Breadcrumb.
 - [ ] Tags side bar.
-***
 
-***
+2020.07.01
+----------
+Switch Server From GCP.
