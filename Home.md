@@ -1,4 +1,4 @@
-## To Do List
+## To-Do List
 
 Lists that I need to do.
 
@@ -12,11 +12,10 @@ Lists that I need to do.
 - [ ] Fix index page 'no results' error.
 - [ ] Optimize all images
 - [ ] Connect local project to a remote database.
-- [ ] cricleci configuration.
 - [ ] Add `php artisan seed`.
 - [ ] Add [Laravel Dust](https://laravel.com/docs/6.x/dusk) test.
 - [ ] Add [Laravel telescope](https://laravel.com/docs/6.x/telescope).
-
+- [ ] cricleci configuration.
 
 2020.01.01
 ----------
