@@ -1,1 +1,1 @@
-[MY BLOG](https://www.xyyolab.com/)
+Go to [BLOG](https://www.xyyolab.com/) check🍺🍺.
