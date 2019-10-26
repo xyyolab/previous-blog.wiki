@@ -10,8 +10,8 @@ Lists that I need to do.
 -----------
 - [ ] Creat Wechat QR code. 
 - [ ] Manage routes.
-- [ ] Fix index page 'no results' error.
-- [ ] Optimize all images
+- [x] Fix index page 'no results' error.
+- [x] Optimize all images
 - [ ] Connect local project to a remote database.
 - [ ] Add `php artisan seed`.
 - [ ] Add [Laravel Dust](https://laravel.com/docs/6.x/dusk) test.
@@ -22,7 +22,7 @@ Lists that I need to do.
 ----------
 
 - [ ] Language Selector.
-- [ ] Appearance Appearance.
+- [ ] Appearance Changing.
 - [ ] Switch to [Vue Router](https://router.vuejs.org/).
 - [ ] Build a docker image for new server.
 - [ ] Breadcrumb.
