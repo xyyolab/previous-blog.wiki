@@ -8,7 +8,7 @@ Lists that I need to do.
 
 2019.10.31
 -----------
-- [ ] Creat Wechat QR code. 
+- [x] Add WeChat ID. 
 - [ ] Manage routes.
 - [x] Fix index page 'no results' error.
 - [x] Optimize all images
