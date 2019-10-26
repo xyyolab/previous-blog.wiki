@@ -9,7 +9,7 @@ Lists that I need to do.
 2019.10.31
 -----------
 - [x] Add WeChat ID. 
-- [ ] Manage routes.
+- [x] Manage routes.
 - [x] Fix index page 'no results' error.
 - [x] Optimize all images
 - [ ] Connect local project to a remote database.
@@ -23,6 +23,7 @@ Lists that I need to do.
 
 - [ ] Language Selector.
 - [ ] Appearance Changing.
+- [ ] fixed navbar.
 - [ ] Switch to [Vue Router](https://router.vuejs.org/).
 - [ ] Build a docker image for new server.
 - [ ] Breadcrumb.
