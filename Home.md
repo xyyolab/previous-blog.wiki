@@ -23,6 +23,7 @@ Lists that I need to do.
 - [ ] fixed navbar.
 - [ ] Switch to [Vue Router](https://router.vuejs.org/).
 - [ ] Switch to [Vuetify](https://vuetifyjs.com/en/getting-started/quick-start).
+- [ ] Switch all scss to sass.
 
 2020.01.01
 ----------
