@@ -36,4 +36,5 @@ Lists that I need to do.
 
 2020.07.01
 ----------
-Switch Server From GCP.
+- [ ] Switch Server From GCP.
+- [ ] Deal with multiple languages.
