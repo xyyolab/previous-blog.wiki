@@ -19,10 +19,10 @@ Lists that I need to do.
 - [ ] Add `php artisan seed`.
 - [ ] Add [Laravel Dust](https://laravel.com/docs/6.x/dusk) test.
 - [ ] Add [Laravel telescope](https://laravel.com/docs/6.x/telescope).
-- [ ] cricleci configuration.
+- [ ] CricleCi configuration.
 - [x] add to [Vuetify](https://vuetifyjs.com/en/getting-started/quick-start).
-- [ ] release my calendar.
-- [ ] add firebase.
+- [ ] Release my calendar.
+- [ ] Add firebase.
 - [x] Switch all css to scss.
 
 2020.01.01
