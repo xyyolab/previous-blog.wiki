@@ -15,15 +15,15 @@ Lists that I need to do.
 
 2019.11.30
 -----------
-- [ ] Connect local project to a remote database.
+- [ ] Switch to [Vue Router](https://router.vuejs.org/).
 - [ ] Add `php artisan seed`.
 - [ ] Add [Laravel Dust](https://laravel.com/docs/6.x/dusk) test.
 - [ ] Add [Laravel telescope](https://laravel.com/docs/6.x/telescope).
 - [ ] cricleci configuration.
-- [ ] fixed navbar.
-- [ ] Switch to [Vue Router](https://router.vuejs.org/).
-- [ ] Switch to [Vuetify](https://vuetifyjs.com/en/getting-started/quick-start).
-- [ ] Switch all scss to sass.
+- [x] add to [Vuetify](https://vuetifyjs.com/en/getting-started/quick-start).
+- [ ] release my calendar.
+- [ ] add firebase.
+- [x] Switch all css to scss.
 
 2020.01.01
 ----------
@@ -32,6 +32,7 @@ Lists that I need to do.
 - [ ] Build a docker image for new server.
 - [ ] Breadcrumb.
 - [ ] Tags sidebar.
+- [ ] fixed navbar.
 
 2020.07.01
 ----------
