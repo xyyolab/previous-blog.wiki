@@ -27,6 +27,7 @@ Lists that I need to do.
 
 2020.01.01
 ----------
+- [ ] Rewrite about page.
 - [ ] Language Selector.
 - [ ] Appearance Changing.
 - [ ] Build a docker image for new server.
