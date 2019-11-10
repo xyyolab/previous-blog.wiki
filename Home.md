@@ -20,9 +20,9 @@ Lists that I need to do.
 - [ ] Add [Laravel Dust](https://laravel.com/docs/6.x/dusk) test.
 - [ ] Add [Laravel telescope](https://laravel.com/docs/6.x/telescope).
 - [ ] CricleCi configuration.
-- [x] add to [Vuetify](https://vuetifyjs.com/en/getting-started/quick-start).
-- [ ] Release my calendar.
-- [ ] Add firebase.
+- [x] Implement to [Vuetify](https://vuetifyjs.com/en/getting-started/quick-start).
+- [x] Release my calendar.
+- [x] Implement firebase.
 - [x] Switch all css to scss.
 
 2020.01.01
