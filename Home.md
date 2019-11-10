@@ -16,7 +16,7 @@ Lists that I need to do.
 2019.11.30
 -----------
 - [x] Switch to [Vue Router](https://router.vuejs.org/).
-- [ ] Add `php artisan seed`.
+- [x] Add some fake data by `seeder` and `factory`.
 - [ ] Add [Laravel Dust](https://laravel.com/docs/6.x/dusk) test.
 - [ ] Add [Laravel telescope](https://laravel.com/docs/6.x/telescope).
 - [ ] CricleCi configuration.
