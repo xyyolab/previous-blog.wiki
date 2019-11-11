@@ -22,12 +22,13 @@ Lists that I need to do.
 - [ ] CricleCi configuration.
 - [x] Implement to [Vuetify](https://vuetifyjs.com/en/getting-started/quick-start).
 - [x] Release my calendar.
-- [x] Implement firebase.
+- [x] Implement Firebase Firestore.
 - [x] Switch all css to scss.
 - [ ] Adjust font-family font-size, make post readable.
 
 2020.01.01
 ----------
+- [ ] Implement Firebase Authenticate. 
 - [ ] Rewrite about page.
 - [ ] Language Selector.
 - [ ] Appearance Changing.
