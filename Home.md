@@ -15,7 +15,7 @@ Lists that I need to do.
 
 2019.11.30
 -----------
-- [x] Switch to [Vue Router](https://router.vuejs.org/).
+- [x] Implement to [Vue Router](https://router.vuejs.org/).
 - [x] Add some fake data by `seeder` and `factory`.
 - [ ] Add [Laravel Dust](https://laravel.com/docs/6.x/dusk) test.
 - [ ] Add [Laravel telescope](https://laravel.com/docs/6.x/telescope).
@@ -24,6 +24,7 @@ Lists that I need to do.
 - [x] Release my calendar.
 - [x] Implement firebase.
 - [x] Switch all css to scss.
+- [ ] Adjust font-family font-size, make post readable.
 
 2020.01.01
 ----------
