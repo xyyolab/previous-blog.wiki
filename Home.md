@@ -18,7 +18,6 @@ Lists that I need to do.
 - [x] Implement to [Vue Router](https://router.vuejs.org/).
 - [x] Add some fake data by `seeder` and `factory`.
 - [ ] Add [Laravel Dust](https://laravel.com/docs/6.x/dusk) test.
-- [ ] Add [Laravel telescope](https://laravel.com/docs/6.x/telescope).
 - [ ] CricleCi configuration.
 - [x] Implement to [Vuetify](https://vuetifyjs.com/en/getting-started/quick-start).
 - [x] Release my calendar.
