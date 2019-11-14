@@ -19,6 +19,8 @@ Lists that I need to do.
 - [x] Add some fake data by `seeder` and `factory`.
 - [ ] Add [Laravel Dust](https://laravel.com/docs/6.x/dusk) test.
 - [ ] CricleCi configuration.
+- [ ] Rewirte about page.
+- [ ] Build a route between front and back.
 - [x] Implement to [Vuetify](https://vuetifyjs.com/en/getting-started/quick-start).
 - [x] Release my calendar.
 - [x] Implement Firebase Firestore.
