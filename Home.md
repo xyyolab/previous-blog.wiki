@@ -25,7 +25,7 @@ Lists that I need to do.
 - [x] Release my calendar.
 - [x] Implement Firebase Firestore.
 - [x] Switch all css to scss.
-- [x] Adjust font-family font-size, make post readable.
+- [ ] Adjust font-family font-size, make post readable.
 
 2020.01.01
 ----------
