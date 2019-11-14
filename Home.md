@@ -26,6 +26,7 @@ Lists that I need to do.
 - [x] Implement Firebase Firestore.
 - [x] Switch all css to scss.
 - [ ] Adjust font-family font-size, make post readable.
+- [ ] add footer made with love
 
 2020.01.01
 ----------
