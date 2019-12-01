@@ -17,7 +17,7 @@ Lists that I need to do.
 -----------
 - [x] Implement to [Vue Router](https://router.vuejs.org/).
 - [x] Add some fake data by `seeder` and `factory`.
-- [ ] Add [Laravel Dust](https://laravel.com/docs/6.x/dusk) test.
+- [x] Add basic [Laravel Dust](https://laravel.com/docs/6.x/dusk) test.
 - [x] Rewirte about page.
 - [x] Implement to [Vuetify](https://vuetifyjs.com/en/getting-started/quick-start).
 - [x] Release my calendar.
@@ -27,15 +27,22 @@ Lists that I need to do.
 
 2020.01.01
 ----------
-- [ ] Implement Firebase Authenticate. 
+- [ ] Tags tree and charts sidebar.
+- [ ] Chat bot.
+- [ ] CricleCi configuration.
+- [ ] Finish Laravel Dusk test.
+- [ ] Implement Circle Ci.
+
+2020.01.01
+----------
+- [ ] Scroll animation with Ae.
 - [ ] Rewrite about page.
+- [ ] fixed navbar.
+- [ ] Breadcrumb.
 - [ ] Language Selector.
 - [ ] Appearance Changing.
 - [ ] Build a docker image for new server.
-- [ ] Breadcrumb.
-- [ ] Tags sidebar.
-- [ ] fixed navbar.
-- [ ] CricleCi configuration.
+- [ ] Implement Firebase Authenticate. 
 
 2020.07.01
 ----------
