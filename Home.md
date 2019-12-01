@@ -18,9 +18,7 @@ Lists that I need to do.
 - [x] Implement to [Vue Router](https://router.vuejs.org/).
 - [x] Add some fake data by `seeder` and `factory`.
 - [ ] Add [Laravel Dust](https://laravel.com/docs/6.x/dusk) test.
-- [ ] CricleCi configuration.
 - [x] Rewirte about page.
-- [ ] Build a route between front and back.
 - [x] Implement to [Vuetify](https://vuetifyjs.com/en/getting-started/quick-start).
 - [x] Release my calendar.
 - [x] Implement Firebase Firestore.
@@ -37,6 +35,7 @@ Lists that I need to do.
 - [ ] Breadcrumb.
 - [ ] Tags sidebar.
 - [ ] fixed navbar.
+- [ ] CricleCi configuration.
 
 2020.07.01
 ----------
