@@ -27,6 +27,7 @@ Lists that I need to do.
 
 2020.01.01
 ----------
+- [ ] Add firebase auth.
 - [ ] Tags tree and charts sidebar.
 - [ ] Chat bot.
 - [ ] CricleCi configuration.
