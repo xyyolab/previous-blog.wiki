@@ -27,12 +27,13 @@ Lists that I need to do.
 
 2020.01.01
 ----------
-- [ ] Add firebase auth.
 - [x] Tags tree and charts sidebar.
-- [ ] Rewrite search logic.
-- [ ] Implement autocompletion.
-- [ ] Rewrite header.
-- [ ] Chat bot.
+- [x] Rewrite search logic.
+- [x] Implement autocompletion.
+- [x] Rewrite header.
+- [x] Rewrite about page.
+- [x] Implement Firebase Authenticate. 
+- [ ] Add Infinity scroll.
 - [ ] CricleCi configuration.
 - [ ] Finish Laravel Dusk test.
 - [ ] Implement Circle Ci.
@@ -40,13 +41,9 @@ Lists that I need to do.
 2020.03.01
 ----------
 - [ ] Scroll animation with Ae.
-- [ ] Rewrite about page.
-- [ ] fixed navbar.
-- [ ] Breadcrumb.
-- [ ] Language Selector.
-- [ ] Appearance Changing.
+- [ ] Chat bot.
 - [ ] Build a docker image for new server.
-- [ ] Implement Firebase Authenticate. 
+
 
 2020.07.01
 ----------
