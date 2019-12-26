@@ -33,6 +33,7 @@ Lists that I need to do.
 - [x] Rewrite header.
 - [x] Rewrite about page.
 - [x] Implement Firebase Authenticate. 
+- [ ] Add Syntax Highlighting to Code Snippets.
 - [ ] Implement some redis.
 - [ ] Real-time chat feature.
 - [ ] CricleCi configuration.
