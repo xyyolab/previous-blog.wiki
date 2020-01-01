@@ -33,16 +33,17 @@ Lists that I need to do.
 - [x] Rewrite header.
 - [x] Rewrite about page.
 - [x] Implement Firebase Authenticate. 
-- [ ] Add Syntax Highlighting to Code Snippets.
-- [ ] Implement some redis.
-- [ ] Real-time chat feature.
-- [ ] CricleCi configuration.
-- [ ] Finish Laravel Dusk test.
-- [ ] Implement Circle Ci.
-- [ ] Flutter Learning note.
+- [x] CricleCi configuration.
+- [x] Finish Laravel Dusk test.
+- [x] Implement Circle Ci.
+
 
 2020.03.01
 ----------
+- [ ] Flutter Learning note.
+- [ ] Implement some redis.
+- [ ] Real-time chat feature.
+- [ ] Add Syntax Highlighting to Code Snippets.
 - [ ] Add Infinity scroll.
 - [ ] Scroll animation with Ae.
 - [ ] Build a docker image for new server.
