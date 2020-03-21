@@ -1,1 +1,0 @@
-Go to [BLOG](https://www.xyyolab.com/) check🍺🍺.
